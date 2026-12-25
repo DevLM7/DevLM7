@@ -16,11 +16,11 @@ Building intelligent applications, AI infrastructure, and scalable software syst
 
 ## 👨‍💻 About Me
 
-I'm a final-year Artificial Intelligence and Data Science undergraduate at **K.J. Somaiya Institute of Technology**, also pursuing a **BS in Data Science at IIT Madras**.
+I'm a final-year Artificial Intelligence and Data Science undergraduate at **K.J. Somaiya Institute of Technology**, also completed a **Diploma in Data Science at IIT Madras**.
 
-I enjoy building software that goes beyond conventional applications — from LLM gateways and retrieval-augmented generation frameworks to database engines, AI agents, and full-stack business platforms.
+I enjoy building software that goes beyond conventional applications, from LLM gateways and retrieval-augmented generation frameworks to database engines, AI agents, and full-stack business platforms.
 
-- 🎓 Pursuing dual degrees in AI & Data Science
+- 🎓 Pursuing degree in AI & Data Science
 - 🤖 Building AI agents, RAG systems, and LLM infrastructure
 - ⚙️ Interested in backend engineering, database internals, and system design
 - 🏆 Recognized as Best Performer Intern at Elevate Labs
